@@ -1,3 +1,8 @@
+<div align="center">
+
+[![Moe Counter](https://count.getloli.com/@hachimimusic?theme=cat-girls-yay&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)]([https://github.com/anka-afk/astrbot_sowing_discord](https://github.com/YoinSama/BiliRemark))
+
+</div>
 # BiliRemark
 
 B 站网页端「用户备注」油猴脚本：给 UP 主打上**只有你自己能看见**的备注（备注名 / 标签 / 颜色 / 长文本），浏览时自动显示在昵称旁，并提供一个页内管理面板统一检索、编辑、导入导出。
